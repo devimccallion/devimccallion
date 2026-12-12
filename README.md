@@ -22,6 +22,7 @@
     <br>
     <br>
     <details> <summary>${\textsf{\color{#dac5c4}.　.　.⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ‪♡}}$  ⠀ ⠀ ⠀ ⠀<img src="https://i.postimg.cc/GtqS8YHm/FEC06442-B2-A7-4-B0-D-861-A-6418784690-F0.gif"width=12px></summary>
+      ${\textsf{\color{#403330}▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄}}$
     </details>
       <img src="https://64.media.tumblr.com/bc5e1651b97972d1e7b7236601da2981/2336a0c4a2c16c12-ac/s540x810/b7d51724ea7d27e552804f96b3babf7d1364fbdd.gifv"width=500px>
       </td>

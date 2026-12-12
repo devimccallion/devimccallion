@@ -19,8 +19,11 @@
     <img src="https://i.postimg.cc/m2mHXncK/Spray-Emre-Pixel.webp"width=90px>
     </details>
       <a href="https://emre.atabook.org/"> leave a message</a>󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀮󠀮󠀮󠀮⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀<img src="https://i.postimg.cc/3JT4xTGP/image.png"width=15px>
-      <br>
-      <br>
+    <br>
+    <br>
+    <details> <summary>${\textsf{\color{#cb6347}.　.　.⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ‪♡}}$</summary>
+         xy
+    </details>
       <img src="https://64.media.tumblr.com/bc5e1651b97972d1e7b7236601da2981/2336a0c4a2c16c12-ac/s540x810/b7d51724ea7d27e552804f96b3babf7d1364fbdd.gifv"width=500px>
       </td>
   </tr>

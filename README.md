@@ -21,7 +21,7 @@
       <a href="https://emre.atabook.org/"> leave a message</a>󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀮󠀮󠀮󠀮⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀<img src="https://i.postimg.cc/3JT4xTGP/image.png"width=15px>
     <br>
     <br>
-    <details> <summary>${\textsf{\color{#dac5c4}.　.　.⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ‪♡}}$ <img src="https://i.postimg.cc/k50M5Fgx/3a1dc3e6362d7ff77140c97f94aa2d9e33491f22.gif"width=15px></summary>
+    <details> <summary>${\textsf{\color{#dac5c4}.　.　.⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ‪♡}}$  ⠀ ⠀<img src="https://i.postimg.cc/k50M5Fgx/3a1dc3e6362d7ff77140c97f94aa2d9e33491f22.gif"width=15px></summary>
     </details>
       <img src="https://64.media.tumblr.com/bc5e1651b97972d1e7b7236601da2981/2336a0c4a2c16c12-ac/s540x810/b7d51724ea7d27e552804f96b3babf7d1364fbdd.gifv"width=500px>
       </td>
